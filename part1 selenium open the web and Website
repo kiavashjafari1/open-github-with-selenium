@@ -1,0 +1,20 @@
+#open the github with selenium:
+
+#imports 
+import time
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.common.keys import Keys
+# open Chrome
+driver = webdriver.Chrome()
+# open web
+driver.get("https://www.google.com")
+# find element and wait 3 seconds
+search_box = driver.find_element(By.NAME, "q")# search in box
+time.sleep(3)
+search_box.send_keys("github")
+time.sleep(1)
+search_box.send_keys(Keys.RETURN)# enter
+# close browser
+time.sleep(6)
+driver.quit()
